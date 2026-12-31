@@ -1,0 +1,7 @@
+.gradle/
+.idea/
+.ipynb_checkpoints/
+build/
+/tmp/
+/app/tmp/
+local.properties

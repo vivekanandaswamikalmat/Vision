@@ -1,14 +1,19 @@
-# VISION - A VOICE ASSISTANT
+# Vision
 
-This android app made using kotlin is for visually impaired people.
+An Android voice assistant that helps blind and visually impaired people use the main features of their phone. Written in Kotlin.
 
-The proposed system is to build a customized application which acts as a voice assistant and can be used to help the visually impaired to access the most important features of their mobile phones. The app consists of four modules. These are:
+- **Messages:** reads new messages aloud, and sends messages you dictate
+- **Phone:** calls a number you type or say
+- **Time and battery:** tells you the time, date and battery level
+- **Camera:** recognises Indian banknotes and says what they are worth
 
+## Banknote recognition
 
-1)Messaging Inbox – In this module the system will speak the new messages for the user and the user can also send messages through Speech Recognition API and text-to-speech API.
+The model is a convolutional neural network trained with TensorFlow and Keras on about 2,000 photos of Indian banknotes. It tells apart 10 classes, from 10 to 2,000 rupees, including old and new designs. It was converted to TensorFlow Lite, so it runs on the phone.
 
-2)Phone Manager – In this module the user can either use the provided dialer or can speak recipient’s phone number to make a call.
+- [Training notebook](SGPCurrencyDetection.ipynb)
+- [App code](app/src/main/java/com/example/vision)
 
-3)Time/Date and Battery Status – In this module the user can get the phone’s current battery status and also know date and time.
+## Try it
 
-4)Camera – This module will be used to identify Indian currency denomination and predict the notes scanned by the camera.    
+Open the project in Android Studio, or install `app-debug.apk` on a phone with Android 5.0 or later.
